@@ -17,6 +17,8 @@ map("n", "<down>", ":resize +2<cr>")
 map("n", "<up>", ":resize -2<cr>")
 map("n", "<leader>co", "gc")
 map("v", "<leader>/", "gcc")
+map("n", "<tab>", ":tabnext<cr>")
+map("n", "<S-tab>", ":tabprev<cr>")
 vim.keymap.set('t', '<C-b>', [[<C-\><C-n>]], { noremap = true })
 
 -- OPTS:
